@@ -1,0 +1,15 @@
+- ros_topic_name: /hw4/paddle/slide_y/cmd_vel
+  gz_topic_name: /hw4/paddle/slide_y/cmd_vel
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+- ros_topic_name: /hw4/paddle/slide_z/cmd_vel
+  gz_topic_name: /hw4/paddle/slide_z/cmd_vel
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+- ros_topic_name: /hw4/paddle/joint_feedback
+  gz_topic_name: /hw4/paddle/joint_feedback
+  ros_type_name: sensor_msgs/msg/JointState
+  gz_type_name: gz.msgs.Model
+  direction: GZ_TO_ROS

@@ -1,0 +1,23 @@
+cmake_minimum_required(VERSION 3.16)
+project(hw4_ball_vision LANGUAGES CXX)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(visualization_msgs REQUIRED)
+find_package(rosgraph_msgs REQUIRED)
+find_package(cv_bridge REQUIRED)
+find_package(OpenCV REQUIRED COMPONENTS core imgproc imgcodecs)
+
+add_executable(ball_vision src/ball_vision.cpp)
+target_compile_features(ball_vision PRIVATE cxx_std_17)
+ament_target_dependencies(ball_vision rclcpp sensor_msgs geometry_msgs visualization_msgs rosgraph_msgs cv_bridge)
+target_link_libraries(ball_vision ${OpenCV_LIBS})
+
+add_executable(vision_monitor test/vision_monitor.cpp)
+target_compile_features(vision_monitor PRIVATE cxx_std_17)
+ament_target_dependencies(vision_monitor rclcpp sensor_msgs geometry_msgs rosgraph_msgs visualization_msgs)
+
+install(TARGETS ball_vision vision_monitor DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
+ament_package()

@@ -1,0 +1,11 @@
+hw4_paddle_control:
+  ros__parameters:
+    use_sim_time: true
+    world_frame: hw4_table_tennis
+    plane_x: 0.90
+    front_x: 0.92
+    home_z: 1.02
+    max_speed_y: 1.65
+    max_speed_z: 1.15
+    max_accel_y: 9.0
+    max_accel_z: 7.0

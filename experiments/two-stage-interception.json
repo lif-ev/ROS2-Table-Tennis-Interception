@@ -1,0 +1,2756 @@
+{
+  "passed": 16,
+  "total": 16,
+  "normal_comparison": {
+    "valid_first": [
+      {
+        "intercept_error_mm": {
+          "n": 6,
+          "mean_abs": 7.3832908920314475,
+          "min": 5.0537361403097885,
+          "max": 10.095153835994793
+        },
+        "intercept_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.064174348008336,
+          "min": -2.630084004395461,
+          "max": 0.5453801063892705
+        },
+        "lead_s": {
+          "n": 6,
+          "mean_abs": 0.7164585635182181,
+          "min": 0.6029148936170184,
+          "max": 0.8004117647058887
+        },
+        "first_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 1.923042135978904,
+          "min": 0.545454244932141,
+          "max": 4.478595968882496
+        },
+        "first_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.1982968333333253,
+          "min": -1.5794610000000042,
+          "max": -0.4516780000000109
+        },
+        "second_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 9.103227989997569,
+          "min": 3.6373710561319834,
+          "max": 11.711109419341925
+        },
+        "second_time_error_ms": {
+          "n": 6,
+          "mean_abs": 5.579875666666624,
+          "min": -6.099042999999971,
+          "max": -4.866991999999959
+        },
+        "trajectory_rmse_mm": {
+          "n": 6,
+          "mean_abs": 5.303633276614934,
+          "min": 3.4460596072361365,
+          "max": 6.715404356751494
+        },
+        "rebound_velocity_error_m_s": {
+          "n": 6,
+          "mean_abs": 0.02491955771645803,
+          "min": 0.018568807779580785,
+          "max": 0.031672026172527956
+        }
+      },
+      {
+        "intercept_error_mm": {
+          "n": 6,
+          "mean_abs": 1.2258445926421977,
+          "min": 0.7448616990024487,
+          "max": 1.9590352004442997
+        },
+        "intercept_time_error_ms": {
+          "n": 6,
+          "mean_abs": 0.4153220182180524,
+          "min": -0.7617543488290801,
+          "max": -0.13031689361076015
+        },
+        "lead_s": {
+          "n": 6,
+          "mean_abs": 0.25229189685155134,
+          "min": 0.1549148936170185,
+          "max": 0.33741176470588874
+        },
+        "first_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 1.562612268494637,
+          "min": 0.7675370026521742,
+          "max": 2.5802883047374934
+        },
+        "first_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.6717363333333308,
+          "min": -2.0924580000000192,
+          "max": -1.1943119999999752
+        },
+        "second_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 1.327982060856886,
+          "min": 0.8197052411217322,
+          "max": 2.0468526701941463
+        },
+        "second_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.3632801666666472,
+          "min": -1.5911129999999218,
+          "max": -1.1484999999999967
+        },
+        "trajectory_rmse_mm": {
+          "n": 6,
+          "mean_abs": 1.3057000583407,
+          "min": 1.1112423491343373,
+          "max": 1.5934217263408628
+        },
+        "rebound_velocity_error_m_s": {
+          "n": 6,
+          "mean_abs": 0.002500287288844554,
+          "min": 0.001089497329051512,
+          "max": 0.004980403696649895
+        }
+      }
+    ],
+    "events": [
+      {
+        "intercept_error_mm": {
+          "n": 6,
+          "mean_abs": 7.6965589126589435,
+          "min": 5.967230782332207,
+          "max": 10.32547877050542
+        },
+        "intercept_time_error_ms": {
+          "n": 6,
+          "mean_abs": 0.8965378515514155,
+          "min": -2.225008348829105,
+          "max": -0.3732916170184897
+        },
+        "lead_s": {
+          "n": 6,
+          "mean_abs": 0.6841252301848848,
+          "min": 0.5709148936170184,
+          "max": 0.7684117647058887
+        },
+        "first_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 1.5617220229218656,
+          "min": 0.4536106846986717,
+          "max": 2.811050897935664
+        },
+        "first_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.4090425000000035,
+          "min": -1.9512389999999935,
+          "max": -1.0853860000000215
+        },
+        "second_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 9.77805106424421,
+          "min": 7.252337364502392,
+          "max": 13.068001611134132
+        },
+        "second_time_error_ms": {
+          "n": 6,
+          "mean_abs": 5.7555161666666415,
+          "min": -6.451859000000004,
+          "max": -4.828438999999962
+        },
+        "trajectory_rmse_mm": {
+          "n": 6,
+          "mean_abs": 5.19915154779906,
+          "min": 3.7334802972854617,
+          "max": 6.326453734384352
+        },
+        "rebound_velocity_error_m_s": {
+          "n": 6,
+          "mean_abs": 0.026659375034959482,
+          "min": 0.018304908861433,
+          "max": 0.033221297265321505
+        }
+      },
+      {
+        "intercept_error_mm": {
+          "n": 6,
+          "mean_abs": 0.9933139348243142,
+          "min": 0.37337852743221406,
+          "max": 1.703361431454986
+        },
+        "intercept_time_error_ms": {
+          "n": 6,
+          "mean_abs": 0.4473743515513995,
+          "min": -0.7211803488291757,
+          "max": -0.1636788936107969
+        },
+        "lead_s": {
+          "n": 6,
+          "mean_abs": 0.23645856351821806,
+          "min": 0.13891489361701848,
+          "max": 0.3214117647058887
+        },
+        "first_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 1.562612268494637,
+          "min": 0.7675370026521742,
+          "max": 2.5802883047374934
+        },
+        "first_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.6717363333333308,
+          "min": -2.0924580000000192,
+          "max": -1.1943119999999752
+        },
+        "second_xy_error_mm": {
+          "n": 6,
+          "mean_abs": 1.0143913183844369,
+          "min": 0.5790289136392147,
+          "max": 1.405385744205877
+        },
+        "second_time_error_ms": {
+          "n": 6,
+          "mean_abs": 1.4379641666666203,
+          "min": -1.7447250000000025,
+          "max": -1.1175579999997964
+        },
+        "trajectory_rmse_mm": {
+          "n": 6,
+          "mean_abs": 1.2693180870007428,
+          "min": 1.1084205654420645,
+          "max": 1.4748893359436845
+        },
+        "rebound_velocity_error_m_s": {
+          "n": 6,
+          "mean_abs": 0.002312724168582018,
+          "min": 0.0005063482230448765,
+          "max": 0.004552476562769389
+        }
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case": "valid_1",
+      "plane_x_m": 0.5,
+      "expected": "valid",
+      "first_s": 0.388,
+      "measured_launch_velocity_m_s": [
+        2.3500000000000734,
+        0.3199999999999875,
+        0.29509499999997846
+      ],
+      "pre_net_fit_count": 17,
+      "pre_net_estimates_correct": 17,
+      "first_contact_m": [
+        -0.3105499999999994,
+        -0.05616000000000204,
+        0.76
+      ],
+      "second_s": 0.943,
+      "second_contact_m": [
+        0.9937000000000001,
+        0.12143999999999033,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.013872340425535094,
+        1.053368927612044
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 17,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 5,
+        "visual_correction": 8,
+        "insufficient_lead": 4,
+        "plane_already_passed": 13,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 23,
+      "vision_post_points": 20,
+      "vision_observed": 87,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.3500000000000187,
+        0.32000000000000045,
+        -3.5111850000000167
+      ],
+      "truth_rebound_m_s": [
+        2.3500000000000187,
+        0.31999999999999423,
+        2.7102960171898522
+      ],
+      "truth_intercept": {
+        "time_s": 0.7319148936170184,
+        "point_m": [
+          0.5,
+          0.05421276595744061,
+          1.134231298290738
+        ],
+        "velocity_m_s": [
+          2.349999999999972,
+          0.31999999999997975,
+          -0.6692489828101328
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        17,
+        8
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.129,
+          "time_s": 0.732095275,
+          "point_m": [
+            0.5,
+            0.0544001156869,
+            1.12779569647
+          ],
+          "velocity_m_s": [
+            2.3492470865,
+            0.318983545508,
+            -0.688233869478
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.261679975783,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 3.4460596072361365,
+          "first_xy_error_mm": 1.2243031652891079,
+          "first_time_error_ms": -1.430425000000013,
+          "incoming_velocity_error_m_s": 0.012063357458144913,
+          "rebound_velocity_error_m_s": 0.022990063939547497,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 11.711109419341925,
+          "second_time_error_ms": -5.691739999999945,
+          "intercept_error_mm": 6.438328254773601,
+          "intercept_time_error_ms": 0.18038138298159812,
+          "lead_s": 0.6029148936170184
+        },
+        {
+          "image_s": 0.545,
+          "pub_s": 0.577,
+          "time_s": 0.731565924,
+          "point_m": [
+            0.5,
+            0.054946025642,
+            1.13436225319
+          ],
+          "velocity_m_s": [
+            2.35065424271,
+            0.320493358258,
+            -0.658814769399
+          ],
+          "samples": 9,
+          "fit_rmse_mm": 0.288653369279,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.14024326153323,
+          "first_xy_error_mm": 0.7675370026521742,
+          "first_time_error_ms": -1.2648359999999914,
+          "incoming_velocity_error_m_s": 0.012004122730379077,
+          "rebound_velocity_error_m_s": 0.0015121801706192406,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.838414239722556,
+          "second_time_error_ms": -1.5441969999999694,
+          "intercept_error_mm": 0.7448616990024487,
+          "intercept_time_error_ms": -0.3489696170184686,
+          "lead_s": 0.1549148936170185
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.731541602,
+          "point_m": [
+            0.5,
+            0.0551185093344,
+            1.12833320774
+          ],
+          "velocity_m_s": [
+            2.35116419927,
+            0.320317168228,
+            -0.679644120256
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.27010847271800004,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 3.7334802972854617,
+          "first_xy_error_mm": 0.9298696070252611,
+          "first_time_error_ms": -1.0857739999999838,
+          "incoming_velocity_error_m_s": 0.012344587320822385,
+          "rebound_velocity_error_m_s": 0.019833764330703347,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 9.210662611845306,
+          "second_time_error_ms": -5.392514999999931,
+          "intercept_error_mm": 5.967230782332207,
+          "intercept_time_error_ms": -0.3732916170184897,
+          "lead_s": 0.5709148936170184
+        },
+        {
+          "image_s": 0.561,
+          "pub_s": 0.593,
+          "time_s": 0.731514018,
+          "point_m": [
+            0.5,
+            0.0545579256635,
+            1.13408890341
+          ],
+          "velocity_m_s": [
+            2.35110306718,
+            0.319126912614,
+            -0.659436846604
+          ],
+          "samples": 10,
+          "fit_rmse_mm": 0.30634426998000003,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.112216196592819,
+          "first_xy_error_mm": 0.7675370026521742,
+          "first_time_error_ms": -1.2648359999999914,
+          "incoming_velocity_error_m_s": 0.012004122730379077,
+          "rebound_velocity_error_m_s": 0.0014136982400763545,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.5790289136392147,
+          "second_time_error_ms": -1.7447250000000025,
+          "intercept_error_mm": 0.37337852743221406,
+          "intercept_time_error_ms": -0.4008756170184036,
+          "lead_s": 0.13891489361701848
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "valid_2",
+      "plane_x_m": 0.8,
+      "expected": "valid",
+      "first_s": 0.405,
+      "measured_launch_velocity_m_s": [
+        2.580000000000022,
+        -0.340000000000007,
+        0.31509499999998597
+      ],
+      "pre_net_fit_count": 18,
+      "pre_net_estimates_correct": 18,
+      "first_contact_m": [
+        -0.2876799999999893,
+        -0.017360000000001662,
+        0.76
+      ],
+      "second_s": 0.982,
+      "second_contact_m": [
+        1.200980000000025,
+        -0.2135400000000057,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.05527131782945807,
+        1.0317038196880746
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 18,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 3,
+        "visual_correction": 15,
+        "insufficient_lead": 4,
+        "plane_already_passed": 9,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 24,
+      "vision_post_points": 25,
+      "vision_observed": 89,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.5800000000000267,
+        -0.34000000000000435,
+        -3.657954999999977
+      ],
+      "truth_rebound_m_s": [
+        2.5800000000000227,
+        -0.340000000000007,
+        2.823952100929002
+      ],
+      "truth_intercept": {
+        "time_s": 0.8255813953488291,
+        "point_m": [
+          0.8,
+          -0.16069767441860652,
+          1.0996027482707265
+        ],
+        "velocity_m_s": [
+          2.5800000000000245,
+          -0.3400000000000067,
+          -1.3207728990709977
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        18,
+        15
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.129,
+          "time_s": 0.824690845,
+          "point_m": [
+            0.8,
+            -0.161434984449,
+            1.09245011881
+          ],
+          "velocity_m_s": [
+            2.58316845249,
+            -0.342285360759,
+            -1.32464525165
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.16825089042799998,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 4.512824196008056,
+          "first_xy_error_mm": 0.545454244932141,
+          "first_time_error_ms": -1.5794610000000042,
+          "incoming_velocity_error_m_s": 0.02099466888661272,
+          "rebound_velocity_error_m_s": 0.031672026172527956,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 10.384642360631801,
+          "second_time_error_ms": -6.099042999999971,
+          "intercept_error_mm": 7.190530876324168,
+          "intercept_time_error_ms": -0.8905503488291222,
+          "lead_s": 0.6965813953488291
+        },
+        {
+          "image_s": 0.529,
+          "pub_s": 0.561,
+          "time_s": 0.824819641,
+          "point_m": [
+            0.8,
+            -0.160112001858,
+            1.10085595517
+          ],
+          "velocity_m_s": [
+            2.58433798168,
+            -0.341503866832,
+            -1.29254862467
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.34077765263800003,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.5335602439581824,
+          "first_xy_error_mm": 2.5802883047374934,
+          "first_time_error_ms": -2.0924580000000192,
+          "incoming_velocity_error_m_s": 0.01899826953293821,
+          "rebound_velocity_error_m_s": 0.004980403696649895,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 2.0468526701941463,
+          "second_time_error_ms": -1.2333979999999967,
+          "intercept_error_mm": 1.3833075871381397,
+          "intercept_time_error_ms": -0.7617543488290801,
+          "lead_s": 0.2645813953488291
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.823356387,
+          "point_m": [
+            0.8,
+            -0.156946788363,
+            1.09470687693
+          ],
+          "velocity_m_s": [
+            2.58765779299,
+            -0.337028039998,
+            -1.30743913564
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.297232151081,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 6.326453734384352,
+          "first_xy_error_mm": 2.811050897935664,
+          "first_time_error_ms": -1.1416430000000255,
+          "incoming_velocity_error_m_s": 0.02242002081547719,
+          "rebound_velocity_error_m_s": 0.028523464524849173,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 7.252337364502392,
+          "second_time_error_ms": -5.697905000000003,
+          "intercept_error_mm": 6.1675523821927225,
+          "intercept_time_error_ms": -2.225008348829105,
+          "lead_s": 0.6645813953488291
+        },
+        {
+          "image_s": 0.545,
+          "pub_s": 0.576,
+          "time_s": 0.824860215,
+          "point_m": [
+            0.8,
+            -0.160261122441,
+            1.10043418512
+          ],
+          "velocity_m_s": [
+            2.58404659999,
+            -0.341879747335,
+            -1.29397293713
+          ],
+          "samples": 8,
+          "fit_rmse_mm": 0.324117850479,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.4748893359436845,
+          "first_xy_error_mm": 2.5802883047374934,
+          "first_time_error_ms": -2.0924580000000192,
+          "incoming_velocity_error_m_s": 0.01899826953293821,
+          "rebound_velocity_error_m_s": 0.004552476562769389,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.405385744205877,
+          "second_time_error_ms": -1.4209349999999565,
+          "intercept_error_mm": 0.939076601498478,
+          "intercept_time_error_ms": -0.7211803488291757,
+          "lead_s": 0.24958139534882917
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "valid_3",
+      "plane_x_m": 1.0,
+      "expected": "valid",
+      "first_s": 0.419,
+      "measured_launch_velocity_m_s": [
+        2.7800000000000016,
+        0.4799999999999801,
+        0.22509499999998261
+      ],
+      "pre_net_fit_count": 19,
+      "pre_net_estimates_correct": 19,
+      "first_contact_m": [
+        -0.33795999999999804,
+        -0.21936000000000638,
+        0.76
+      ],
+      "second_s": 1.032,
+      "second_contact_m": [
+        1.3661800000000077,
+        0.0748799999999981,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.16100719424461035,
+        1.0704661378790723
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 19,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 4,
+        "visual_correction": 18,
+        "insufficient_lead": 4,
+        "plane_already_passed": 7,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 25,
+      "vision_post_points": 29,
+      "vision_observed": 87,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.7800000000000056,
+        0.4800000000000022,
+        -3.8852949999999993
+      ],
+      "truth_rebound_m_s": [
+        2.7800000000000193,
+        0.48000000000000853,
+        3.000000163048352
+      ],
+      "truth_intercept": {
+        "time_s": 0.8992805755395659,
+        "point_m": [
+          1.0,
+          0.011654676258988615,
+          1.0894665346590717
+        ],
+        "velocity_m_s": [
+          2.780000000000002,
+          0.48000000000000603,
+          -1.694084836951591
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        19,
+        18
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.129,
+          "time_s": 0.897558947,
+          "point_m": [
+            1.0,
+            0.0140232979655,
+            1.08349042842
+          ],
+          "velocity_m_s": [
+            2.78566814885,
+            0.482713549059,
+            -1.71994858917
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.404701436861,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 6.3735981825657095,
+          "first_xy_error_mm": 2.591550271529316,
+          "first_time_error_ms": -1.0908009999999746,
+          "incoming_velocity_error_m_s": 0.019232221531146294,
+          "rebound_velocity_error_m_s": 0.026054687756270265,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 6.979740344903435,
+          "second_time_error_ms": -5.443411999999981,
+          "intercept_error_mm": 6.428391289368525,
+          "intercept_time_error_ms": -1.7216285395658115,
+          "lead_s": 0.7702805755395659
+        },
+        {
+          "image_s": 0.561,
+          "pub_s": 0.593,
+          "time_s": 0.898862293,
+          "point_m": [
+            1.0,
+            0.0119685190942,
+            1.09037260383
+          ],
+          "velocity_m_s": [
+            2.78152315857,
+            0.47962127154,
+            -1.70583329154
+          ],
+          "samples": 8,
+          "fit_rmse_mm": 0.163174706431,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.1112423491343373,
+          "first_xy_error_mm": 2.0139258333022605,
+          "first_time_error_ms": -1.899433000000006,
+          "incoming_velocity_error_m_s": 0.01822290648043566,
+          "rebound_velocity_error_m_s": 0.0022524981833065955,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.8197052411217322,
+          "second_time_error_ms": -1.225067000000024,
+          "intercept_error_mm": 0.958884074182058,
+          "intercept_time_error_ms": -0.418282539565884,
+          "lead_s": 0.3062805755395659
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.898792633,
+          "point_m": [
+            1.0,
+            0.0117578558902,
+            1.08013210607
+          ],
+          "velocity_m_s": [
+            2.7815900948,
+            0.479324624078,
+            -1.73994191445
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.456646692266,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 5.195102069024389,
+          "first_xy_error_mm": 2.0643024153048546,
+          "first_time_error_ms": -1.9512389999999935,
+          "incoming_velocity_error_m_s": 0.017549320366107277,
+          "rebound_velocity_error_m_s": 0.033221297265321505,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 13.068001611134132,
+          "second_time_error_ms": -6.19171400000007,
+          "intercept_error_mm": 9.334998828107949,
+          "intercept_time_error_ms": -0.4879425395658554,
+          "lead_s": 0.7382805755395658
+        },
+        {
+          "image_s": 0.577,
+          "pub_s": 0.609,
+          "time_s": 0.898807952,
+          "point_m": [
+            1.0,
+            0.0121015036597,
+            1.09029340949
+          ],
+          "velocity_m_s": [
+            2.78188960586,
+            0.480006865135,
+            -1.70571690349
+          ],
+          "samples": 9,
+          "fit_rmse_mm": 0.159642815552,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.262239045173547,
+          "first_xy_error_mm": 2.0139258333022605,
+          "first_time_error_ms": -1.899433000000006,
+          "incoming_velocity_error_m_s": 0.01822290648043566,
+          "rebound_velocity_error_m_s": 0.0022378856191283204,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.8999926176709928,
+          "second_time_error_ms": -1.300690999999965,
+          "intercept_error_mm": 0.9398812223091259,
+          "intercept_time_error_ms": -0.4726235395658973,
+          "lead_s": 0.2902805755395659
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "valid_4",
+      "plane_x_m": 1.0,
+      "expected": "valid",
+      "first_s": 0.41,
+      "measured_launch_velocity_m_s": [
+        2.550000000000051,
+        0.4500000000000063,
+        0.26509499999998365
+      ],
+      "pre_net_fit_count": 19,
+      "pre_net_estimates_correct": 19,
+      "first_contact_m": [
+        -0.3270499999999926,
+        0.014050000000000422,
+        0.76
+      ],
+      "second_s": 1.003,
+      "second_contact_m": [
+        1.1850999999999876,
+        0.2809000000000009,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        0.071764705882352,
+        1.0704776344768878
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 18,
+        "insufficient_lead": 5,
+        "contact_window_excluded": 2,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 5,
+        "visual_correction": 20,
+        "plane_already_passed": 3,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 24,
+      "vision_post_points": 31,
+      "vision_observed": 88,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.5499999999999874,
+        0.4499999999999963,
+        -3.7570049999999893
+      ],
+      "truth_rebound_m_s": [
+        2.5499999999999727,
+        0.4499999999999971,
+        2.9006546634033854
+      ],
+      "truth_intercept": {
+        "time_s": 0.9294117647058887,
+        "point_m": [
+          1.0,
+          0.24823529411765038,
+          0.9641245465958505
+        ],
+        "velocity_m_s": [
+          2.549999999999939,
+          0.45000000000000556,
+          -2.176020336596583
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        18,
+        20
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.129,
+          "time_s": 0.928994743,
+          "point_m": [
+            1.0,
+            0.249569883605,
+            0.954117998646
+          ],
+          "velocity_m_s": [
+            2.55115006723,
+            0.450736069254,
+            -2.21858297711
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.256916233973,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 5.871304867347274,
+          "first_xy_error_mm": 1.2415163026337315,
+          "first_time_error_ms": -1.5144729999999607,
+          "incoming_velocity_error_m_s": 0.016630537959017783,
+          "rebound_velocity_error_m_s": 0.027932605221236903,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 11.130502122768135,
+          "second_time_error_ms": -5.806535999999918,
+          "intercept_error_mm": 10.095153835994793,
+          "intercept_time_error_ms": -0.41702170588875376,
+          "lead_s": 0.8004117647058887
+        },
+        {
+          "image_s": 0.561,
+          "pub_s": 0.592,
+          "time_s": 0.928924726,
+          "point_m": [
+            1.0,
+            0.249470121964,
+            0.9656454079
+          ],
+          "velocity_m_s": [
+            2.55156679933,
+            0.451368648948,
+            -2.18793545799
+          ],
+          "samples": 9,
+          "fit_rmse_mm": 0.324038629266,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.5934217263408628,
+          "first_xy_error_mm": 1.2704492447378972,
+          "first_time_error_ms": -1.6467569999999987,
+          "incoming_velocity_error_m_s": 0.016930831804680583,
+          "rebound_velocity_error_m_s": 0.002928751272721149,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.7795201000339231,
+          "second_time_error_ms": -1.1484999999999967,
+          "intercept_error_mm": 1.9590352004442997,
+          "intercept_time_error_ms": -0.48703870588873155,
+          "lead_s": 0.33741176470588874
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.92897678,
+          "point_m": [
+            1.0,
+            0.247924937113,
+            0.953803733141
+          ],
+          "velocity_m_s": [
+            2.55119025016,
+            0.448861162629,
+            -2.22016561869
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.279998984722,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 5.844977830015549,
+          "first_xy_error_mm": 1.3278970384163469,
+          "first_time_error_ms": -1.7089279999999984,
+          "incoming_velocity_error_m_s": 0.016464330135629705,
+          "rebound_velocity_error_m_s": 0.029703783147300298,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 11.739017962439597,
+          "second_time_error_ms": -5.970664999999875,
+          "intercept_error_mm": 10.32547877050542,
+          "intercept_time_error_ms": -0.4349847058887635,
+          "lead_s": 0.7684117647058887
+        },
+        {
+          "image_s": 0.577,
+          "pub_s": 0.608,
+          "time_s": 0.928991031,
+          "point_m": [
+            1.0,
+            0.249123978711,
+            0.965577708617
+          ],
+          "velocity_m_s": [
+            2.55119359454,
+            0.450539063138,
+            -2.18841518837
+          ],
+          "samples": 10,
+          "fit_rmse_mm": 0.315159542067,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.3559226484205582,
+          "first_xy_error_mm": 1.2704492447378972,
+          "first_time_error_ms": -1.6467569999999987,
+          "incoming_velocity_error_m_s": 0.016930831804680583,
+          "rebound_velocity_error_m_s": 0.0025880129878923875,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.368478256262754,
+          "second_time_error_ms": -1.1175579999997964,
+          "intercept_error_mm": 1.703361431454986,
+          "intercept_time_error_ms": -0.4207337058886873,
+          "lead_s": 0.3214117647058887
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "valid_5",
+      "plane_x_m": 0.6,
+      "expected": "valid",
+      "first_s": 0.374,
+      "measured_launch_velocity_m_s": [
+        2.350000000000073,
+        -0.22000000000000033,
+        0.4350949999999906
+      ],
+      "pre_net_fit_count": 16,
+      "pre_net_estimates_correct": 16,
+      "first_contact_m": [
+        -0.4634499999999969,
+        0.36794000000000077,
+        0.76
+      ],
+      "second_s": 0.885,
+      "second_contact_m": [
+        0.7374000000000188,
+        0.2555200000000018,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        0.32455319148936357,
+        1.083172944551539
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 16,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 9,
+        "visual_correction": 11,
+        "insufficient_lead": 4,
+        "plane_already_passed": 3,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 22,
+      "vision_post_points": 27,
+      "vision_observed": 86,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.3499999999999592,
+        -0.21999999999999814,
+        -3.2338450000000045
+      ],
+      "truth_rebound_m_s": [
+        2.350000000000022,
+        -0.2199999999999996,
+        2.4955288422615522
+      ],
+      "truth_intercept": {
+        "time_s": 0.8255319148936108,
+        "point_m": [
+          0.6,
+          0.2683829787234073,
+          0.909125734065145
+        ],
+        "velocity_m_s": [
+          2.350000000000072,
+          -0.21999999999999778,
+          -1.9533061577384752
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        16,
+        11
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.127,
+          "time_s": 0.826077295,
+          "point_m": [
+            0.6,
+            0.269920166305,
+            0.900162994226
+          ],
+          "velocity_m_s": [
+            2.34817643401,
+            -0.219047306044,
+            -1.95780389399
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.367121885101,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 4.902608449780931,
+          "first_xy_error_mm": 1.4568328626066314,
+          "first_time_error_ms": -1.1229429999999874,
+          "incoming_velocity_error_m_s": 0.011121881139003626,
+          "rebound_velocity_error_m_s": 0.018568807779580785,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 10.77600263620814,
+          "second_time_error_ms": -4.866991999999959,
+          "intercept_error_mm": 9.09360495541781,
+          "intercept_time_error_ms": 0.5453801063892705,
+          "lead_s": 0.6985319148936108
+        },
+        {
+          "image_s": 0.593,
+          "pub_s": 0.625,
+          "time_s": 0.825401598,
+          "point_m": [
+            0.6,
+            0.269614808667,
+            0.90898608317
+          ],
+          "velocity_m_s": [
+            2.3494584484,
+            -0.219090665606,
+            -1.93246230672
+          ],
+          "samples": 13,
+          "fit_rmse_mm": 0.339863313549,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.248195228602698,
+          "first_xy_error_mm": 0.8589980850066542,
+          "first_time_error_ms": -1.1943119999999752,
+          "incoming_velocity_error_m_s": 0.011038064831528622,
+          "rebound_velocity_error_m_s": 0.001089497329051512,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.54786910902115,
+          "second_time_error_ms": -1.4374059999999744,
+          "intercept_error_mm": 1.2397206872705033,
+          "intercept_time_error_ms": -0.13031689361076015,
+          "lead_s": 0.20053191489361077
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.825060238,
+          "point_m": [
+            0.6,
+            0.271372495979,
+            0.902224475447
+          ],
+          "velocity_m_s": [
+            2.35129036867,
+            -0.217455087187,
+            -1.94745324663
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.337557002403,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 5.2155688300906,
+          "first_xy_error_mm": 1.783601494150395,
+          "first_time_error_ms": -1.0853860000000215,
+          "incoming_velocity_error_m_s": 0.011290106063780843,
+          "rebound_velocity_error_m_s": 0.018304908861433,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 8.721997287683358,
+          "second_time_error_ms": -4.828438999999962,
+          "intercept_error_mm": 7.520943021723171,
+          "intercept_time_error_ms": -0.47167689361082843,
+          "lead_s": 0.6645319148936107
+        },
+        {
+          "image_s": 0.609,
+          "pub_s": 0.641,
+          "time_s": 0.825368236,
+          "point_m": [
+            0.6,
+            0.269381596483,
+            0.909067201779
+          ],
+          "velocity_m_s": [
+            2.3496759553,
+            -0.219758098129,
+            -1.93208881382
+          ],
+          "samples": 14,
+          "fit_rmse_mm": 0.339840970471,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.1084205654420645,
+          "first_xy_error_mm": 0.8589980850066542,
+          "first_time_error_ms": -1.1943119999999752,
+          "incoming_velocity_error_m_s": 0.011038064831528622,
+          "rebound_velocity_error_m_s": 0.0005063482230448765,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.2498752876550046,
+          "second_time_error_ms": -1.4296780000000453,
+          "intercept_error_mm": 1.000331674143781,
+          "intercept_time_error_ms": -0.1636788936107969,
+          "lead_s": 0.18453191489361076
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "valid_6",
+      "plane_x_m": 0.7,
+      "expected": "valid",
+      "first_s": 0.426,
+      "measured_launch_velocity_m_s": [
+        2.2699999999999965,
+        0.37999999999999057,
+        0.19509499999997518
+      ],
+      "pre_net_fit_count": 20,
+      "pre_net_estimates_correct": 20,
+      "first_contact_m": [
+        -0.2852499999999972,
+        0.34149999999999636,
+        0.76
+      ],
+      "second_s": 1.055,
+      "second_contact_m": [
+        1.14258000000003,
+        0.5805200000000027,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        0.38925110132157964,
+        1.087299280634664
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 19,
+        "insufficient_lead": 5,
+        "contact_window_excluded": 2,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 5,
+        "visual_correction": 14,
+        "plane_already_passed": 12,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 25,
+      "vision_post_points": 25,
+      "vision_observed": 88,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.2700000000000498,
+        0.37999999999998924,
+        -3.9839649999999542
+      ],
+      "truth_rebound_m_s": [
+        2.27000000000005,
+        0.37999999999999184,
+        3.0764084602653514
+      ],
+      "truth_intercept": {
+        "time_s": 0.8590308370043954,
+        "point_m": [
+          0.7,
+          0.5064317180616638,
+          1.1924270954742273
+        ],
+        "velocity_m_s": [
+          2.269999999999992,
+          0.38000000000004663,
+          -1.1566065397346381
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        19,
+        14
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.129,
+          "time_s": 0.856400753,
+          "point_m": [
+            0.7,
+            0.50874034744,
+            1.1879314888
+          ],
+          "velocity_m_s": [
+            2.27768335329,
+            0.383070185951,
+            -1.16653022921
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.383771061653,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 6.715404356751494,
+          "first_xy_error_mm": 4.478595968882496,
+          "first_time_error_ms": -0.4516780000000109,
+          "incoming_velocity_error_m_s": 0.021702433544483465,
+          "rebound_velocity_error_m_s": 0.022299155429584785,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 3.6373710561319834,
+          "second_time_error_ms": -5.571530999999963,
+          "intercept_error_mm": 5.0537361403097885,
+          "intercept_time_error_ms": -2.630084004395461,
+          "lead_s": 0.7300308370043954
+        },
+        {
+          "image_s": 0.577,
+          "pub_s": 0.609,
+          "time_s": 0.858685267,
+          "point_m": [
+            0.7,
+            0.50729936709,
+            1.19305199426
+          ],
+          "velocity_m_s": [
+            2.27062548831,
+            0.380275245481,
+            -1.16610247699
+          ],
+          "samples": 9,
+          "fit_rmse_mm": 0.18436920476600002,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.2075375404748894,
+          "first_xy_error_mm": 1.8844751405313427,
+          "first_time_error_ms": -1.932621999999995,
+          "incoming_velocity_error_m_s": 0.017719158406446226,
+          "rebound_velocity_error_m_s": 0.002238393080718933,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.9355310050478085,
+          "second_time_error_ms": -1.5911129999999218,
+          "intercept_error_mm": 1.0692583078157367,
+          "intercept_time_error_ms": -0.3455700043953902,
+          "lead_s": 0.25003083700439543
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.857644514,
+          "point_m": [
+            0.7,
+            0.506113468137,
+            1.18557132851
+          ],
+          "velocity_m_s": [
+            2.27413638646,
+            0.379205727926,
+            -1.1880997493
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.454819839571,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 4.87932652599401,
+          "first_xy_error_mm": 0.4536106846986717,
+          "first_time_error_ms": -1.4812849999999989,
+          "incoming_velocity_error_m_s": 0.019573376860099564,
+          "rebound_velocity_error_m_s": 0.030369032080149596,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 8.67628954786047,
+          "second_time_error_ms": -6.451859000000004,
+          "intercept_error_mm": 6.8631496910921905,
+          "intercept_time_error_ms": -1.386323004395451,
+          "lead_s": 0.6980308370043954
+        },
+        {
+          "image_s": 0.593,
+          "pub_s": 0.625,
+          "time_s": 0.858525683,
+          "point_m": [
+            0.7,
+            0.507082321188,
+            1.1931915814
+          ],
+          "velocity_m_s": [
+            2.27161321152,
+            0.379849032396,
+            -1.16466338146
+          ],
+          "samples": 10,
+          "fit_rmse_mm": 0.192874248051,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.3022207304317834,
+          "first_xy_error_mm": 1.8844751405313427,
+          "first_time_error_ms": -1.932621999999995,
+          "incoming_velocity_error_m_s": 0.017719158406446226,
+          "rebound_velocity_error_m_s": 0.00257792337858078,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.5835870908727773,
+          "second_time_error_ms": -1.6141979999999556,
+          "intercept_error_mm": 1.0038541521073006,
+          "intercept_time_error_ms": -0.5051540043954361,
+          "lead_s": 0.23403083700439542
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "plane_near",
+      "plane_x_m": 0.45,
+      "expected": "valid",
+      "first_s": 0.405,
+      "measured_launch_velocity_m_s": [
+        2.580000000000022,
+        -0.340000000000007,
+        0.31509499999998597
+      ],
+      "pre_net_fit_count": 18,
+      "pre_net_estimates_correct": 18,
+      "first_contact_m": [
+        -0.2876799999999893,
+        -0.017360000000001662,
+        0.76
+      ],
+      "second_s": 0.982,
+      "second_contact_m": [
+        1.200980000000025,
+        -0.2135400000000057,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.05527131782945807,
+        1.0317038196880746
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 18,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 3,
+        "visual_correction": 7,
+        "insufficient_lead": 4,
+        "plane_already_passed": 17,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 24,
+      "vision_post_points": 17,
+      "vision_observed": 88,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.5800000000000267,
+        -0.34000000000000435,
+        -3.657954999999977
+      ],
+      "truth_rebound_m_s": [
+        2.5800000000000227,
+        -0.340000000000007,
+        2.823952100929002
+      ],
+      "truth_intercept": {
+        "time_s": 0.6899224806201483,
+        "point_m": [
+          0.45,
+          -0.1145736434108541,
+          1.1859664012454652
+        ],
+        "velocity_m_s": [
+          2.580000000000082,
+          -0.34000000000001424,
+          0.05262710092894919
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        18,
+        7
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.128,
+          "time_s": 0.689198326,
+          "point_m": [
+            0.45,
+            -0.115057878786,
+            1.18188255837
+          ],
+          "velocity_m_s": [
+            2.58316845249,
+            -0.342285360759,
+            0.00453635735399
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.16825089042799998,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 2.7841520833643565,
+          "first_xy_error_mm": 0.545454244932141,
+          "first_time_error_ms": -1.5794610000000042,
+          "incoming_velocity_error_m_s": 0.02099466888661272,
+          "rebound_velocity_error_m_s": 0.031672026172527956,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 10.384642360631801,
+          "second_time_error_ms": -6.099042999999971,
+          "intercept_error_mm": 4.1124514015403335,
+          "intercept_time_error_ms": -0.7241546201482985,
+          "lead_s": 0.5619224806201483
+        },
+        {
+          "image_s": 0.529,
+          "pub_s": 0.561,
+          "time_s": 0.689388439,
+          "point_m": [
+            0.45,
+            -0.113861722584,
+            1.18594176966
+          ],
+          "velocity_m_s": [
+            2.58433798168,
+            -0.341503866832,
+            0.0360314698617
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.34077765263800003,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.284628954843985,
+          "first_xy_error_mm": 2.5802883047374934,
+          "first_time_error_ms": -2.0924580000000192,
+          "incoming_velocity_error_m_s": 0.01899826953293821,
+          "rebound_velocity_error_m_s": 0.004980403696649895,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 2.0468526701941463,
+          "second_time_error_ms": -1.2333979999999967,
+          "intercept_error_mm": 0.7123468106976781,
+          "intercept_time_error_ms": -0.5340416201482512,
+          "lead_s": 0.12892248062014822
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.688098935,
+          "point_m": [
+            0.45,
+            -0.111361234385,
+            1.18181285639
+          ],
+          "velocity_m_s": [
+            2.58765779299,
+            -0.337028039998,
+            0.0194364695055
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.297232151081,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 4.848738848577394,
+          "first_xy_error_mm": 2.811050897935664,
+          "first_time_error_ms": -1.1416430000000255,
+          "incoming_velocity_error_m_s": 0.02242002081547719,
+          "rebound_velocity_error_m_s": 0.028523464524849173,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 7.252337364502392,
+          "second_time_error_ms": -5.697905000000003,
+          "intercept_error_mm": 5.250857702866177,
+          "intercept_time_error_ms": -1.8235456201483036,
+          "lead_s": 0.5289224806201482
+        },
+        {
+          "image_s": 0.545,
+          "pub_s": 0.577,
+          "time_s": 0.689413741,
+          "point_m": [
+            0.45,
+            -0.113954716215,
+            1.18571236631
+          ],
+          "velocity_m_s": [
+            2.58404659999,
+            -0.341879747335,
+            0.0347569704622
+          ],
+          "samples": 8,
+          "fit_rmse_mm": 0.324117850479,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.2580723364973252,
+          "first_xy_error_mm": 2.5802883047374934,
+          "first_time_error_ms": -2.0924580000000192,
+          "incoming_velocity_error_m_s": 0.01899826953293821,
+          "rebound_velocity_error_m_s": 0.004552476562769389,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.405385744205877,
+          "second_time_error_ms": -1.4209349999999565,
+          "intercept_error_mm": 0.6690326017501778,
+          "intercept_time_error_ms": -0.5087396201483019,
+          "lead_s": 0.11292248062014831
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "plane_far",
+      "plane_x_m": 1.05,
+      "expected": "valid",
+      "first_s": 0.405,
+      "measured_launch_velocity_m_s": [
+        2.580000000000022,
+        -0.340000000000007,
+        0.31509499999998597
+      ],
+      "pre_net_fit_count": 18,
+      "pre_net_estimates_correct": 18,
+      "first_contact_m": [
+        -0.2876799999999893,
+        -0.017360000000001662,
+        0.76
+      ],
+      "second_s": 0.982,
+      "second_contact_m": [
+        1.200980000000025,
+        -0.2135400000000057,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.05527131782945807,
+        1.0317038196880746
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 18,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "awaiting_visual_net_exit": 3,
+        "visual_correction": 21,
+        "insufficient_lead": 4,
+        "plane_already_passed": 3,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 24,
+      "vision_post_points": 31,
+      "vision_observed": 89,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.5800000000000267,
+        -0.34000000000000435,
+        -3.657954999999977
+      ],
+      "truth_rebound_m_s": [
+        2.5800000000000227,
+        -0.340000000000007,
+        2.823952100929002
+      ],
+      "truth_intercept": {
+        "time_s": 0.9224806201550297,
+        "point_m": [
+          1.05,
+          -0.1936434108527154,
+          0.9273713142522291
+        ],
+        "velocity_m_s": [
+          2.5800000000000245,
+          -0.3400000000000067,
+          -2.252722899070967
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        18,
+        21
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.129,
+          "time_s": 0.921471215,
+          "point_m": [
+            1.05,
+            -0.194561488494,
+            0.918308071718
+          ],
+          "velocity_m_s": [
+            2.58316845249,
+            -0.342285360759,
+            -2.27406068665
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.16825089042799998,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 6.129200312534264,
+          "first_xy_error_mm": 0.545454244932141,
+          "first_time_error_ms": -1.5794610000000042,
+          "incoming_velocity_error_m_s": 0.02099466888661272,
+          "rebound_velocity_error_m_s": 0.031672026172527956,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 10.384642360631801,
+          "second_time_error_ms": -6.099042999999971,
+          "intercept_error_mm": 9.10962303224924,
+          "intercept_time_error_ms": -1.0094051550297856,
+          "lead_s": 0.7934806201550297
+        },
+        {
+          "image_s": 0.529,
+          "pub_s": 0.561,
+          "time_s": 0.921556214,
+          "point_m": [
+            1.05,
+            -0.193147915625,
+            0.92991841448
+          ],
+          "velocity_m_s": [
+            2.58433798168,
+            -0.341503866832,
+            -2.24153440647
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.34077765263800003,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.7509323868753797,
+          "first_xy_error_mm": 2.5802883047374934,
+          "first_time_error_ms": -2.0924580000000192,
+          "incoming_velocity_error_m_s": 0.01899826953293821,
+          "rebound_velocity_error_m_s": 0.004980403696649895,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 2.0468526701941463,
+          "second_time_error_ms": -1.2333979999999967,
+          "intercept_error_mm": 2.5948477972704844,
+          "intercept_time_error_ms": -0.9244061550297555,
+          "lead_s": 0.3614806201550297
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.919968853,
+          "point_m": [
+            1.05,
+            -0.189507898348,
+            0.922608842449
+          ],
+          "velocity_m_s": [
+            2.58765779299,
+            -0.337028039998,
+            -2.25520742504
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.297232151081,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 7.5875184081640406,
+          "first_xy_error_mm": 2.811050897935664,
+          "first_time_error_ms": -1.1416430000000255,
+          "incoming_velocity_error_m_s": 0.02242002081547719,
+          "rebound_velocity_error_m_s": 0.028523464524849173,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 7.252337364502392,
+          "second_time_error_ms": -5.697905000000003,
+          "intercept_error_mm": 6.3074243041997295,
+          "intercept_time_error_ms": -2.511767155029765,
+          "lead_s": 0.7614806201550297
+        },
+        {
+          "image_s": 0.545,
+          "pub_s": 0.577,
+          "time_s": 0.921607696,
+          "point_m": [
+            1.05,
+            -0.193337126889,
+            0.929334394129
+          ],
+          "velocity_m_s": [
+            2.58404659999,
+            -0.341879747335,
+            -2.24306572826
+          ],
+          "samples": 8,
+          "fit_rmse_mm": 0.324117850479,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.666305055112474,
+          "first_xy_error_mm": 2.5802883047374934,
+          "first_time_error_ms": -2.0924580000000192,
+          "incoming_velocity_error_m_s": 0.01899826953293821,
+          "rebound_velocity_error_m_s": 0.004552476562769389,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 1.405385744205877,
+          "second_time_error_ms": -1.4209349999999565,
+          "intercept_error_mm": 1.986829753404177,
+          "intercept_time_error_ms": -0.8729241550297084,
+          "lead_s": 0.3454806201550298
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true
+      },
+      "passed": true
+    },
+    {
+      "case": "no_clear",
+      "plane_x_m": 0.6,
+      "expected": "no_clear",
+      "first_s": 0.379,
+      "measured_launch_velocity_m_s": [
+        0.650000000000039,
+        -2.2395183775777384e-19,
+        0.23509500000001254
+      ],
+      "pre_net_fit_count": 17,
+      "pre_net_estimates_correct": 17,
+      "first_contact_m": [
+        -0.914299999999985,
+        0.03,
+        0.76
+      ],
+      "second_s": 0.929,
+      "second_contact_m": [
+        -0.5567999999999633,
+        0.03,
+        0.76
+      ],
+      "net_actually_clear": false,
+      "net_hit_s": null,
+      "net_center_m": null,
+      "statuses": {
+        "collecting_incoming": 4,
+        "cannot_reach_net": 47,
+        "contact_window_excluded": 2,
+        "collecting_rebound": 3,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 22,
+      "vision_post_points": 32,
+      "vision_observed": 89,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        0.6500000000000419,
+        -2.216124395696872e-16,
+        -3.4828949999999774
+      ],
+      "truth_rebound_m_s": [
+        0.6500000000000404,
+        -2.230033126213798e-16,
+        2.68838874316257
+      ],
+      "truth_intercept": null,
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true
+      },
+      "passed": true
+    },
+    {
+      "case": "net_hit",
+      "plane_x_m": 0.6,
+      "expected": "net_hit",
+      "first_s": 0.388,
+      "measured_launch_velocity_m_s": [
+        2.4499999999999558,
+        0.0,
+        0.29509499999997846
+      ],
+      "pre_net_fit_count": 17,
+      "pre_net_estimates_correct": 17,
+      "first_contact_m": [
+        -0.10185000000000727,
+        0.0,
+        0.76
+      ],
+      "second_s": 0.943,
+      "second_contact_m": [
+        -0.03179496617695422,
+        0.0,
+        0.76
+      ],
+      "net_actually_clear": false,
+      "net_hit_s": 0.419,
+      "net_center_m": null,
+      "statuses": {
+        "collecting_incoming": 4,
+        "net_clearance_failed": 17,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "unconfirmed_rebound": 41,
+        "high_residual": 20
+      },
+      "vision_pre_points": 23,
+      "vision_post_points": 1,
+      "vision_observed": 88,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.450000000000007,
+        0.0,
+        -3.5111850000000167
+      ],
+      "truth_rebound_m_s": null,
+      "truth_intercept": null,
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true
+      },
+      "passed": true
+    },
+    {
+      "case": "unreachable_plane",
+      "plane_x_m": 1.3,
+      "expected": "unreachable_plane",
+      "first_s": 0.405,
+      "measured_launch_velocity_m_s": [
+        2.580000000000022,
+        -0.340000000000007,
+        0.31509499999998597
+      ],
+      "pre_net_fit_count": 18,
+      "pre_net_estimates_correct": 18,
+      "first_contact_m": [
+        -0.2876799999999893,
+        -0.017360000000001662,
+        0.76
+      ],
+      "second_s": 0.982,
+      "second_contact_m": [
+        1.200980000000025,
+        -0.2135400000000057,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.05527131782945807,
+        1.0317038196880746
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "second_descent_before_plane": 49,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 24,
+      "vision_post_points": 35,
+      "vision_observed": 87,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        2.5800000000000267,
+        -0.34000000000000435,
+        -3.657954999999977
+      ],
+      "truth_rebound_m_s": [
+        2.5800000000000227,
+        -0.340000000000007,
+        2.823952100929002
+      ],
+      "truth_intercept": null,
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true
+      },
+      "passed": true
+    },
+    {
+      "case": "early_table",
+      "plane_x_m": 0.72,
+      "expected": "early_table",
+      "first_s": 0.365,
+      "measured_launch_velocity_m_s": [
+        1.8500000000000243,
+        -0.12000000000000915,
+        0.24509499999997952
+      ],
+      "pre_net_fit_count": 16,
+      "pre_net_estimates_correct": 16,
+      "first_contact_m": [
+        -0.34659999999999447,
+        0.09632000000000007,
+        0.76
+      ],
+      "second_s": 0.892,
+      "second_contact_m": [
+        0.6283500000000086,
+        0.03307999999999993,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        0.0738378378378392,
+        1.0912642847291063
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "second_descent_before_plane": 43,
+        "contact_window_excluded": 3,
+        "collecting_rebound": 3,
+        "flight_complete": 1,
+        "observation_gap": 1
+      },
+      "vision_pre_points": 21,
+      "vision_post_points": 31,
+      "vision_observed": 81,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": [
+        1.8500000000000165,
+        -0.1199999999999956,
+        -3.3355550000000402
+      ],
+      "truth_rebound_m_s": [
+        1.8500000000000065,
+        -0.11999999999999487,
+        2.574291261537407
+      ],
+      "truth_intercept": null,
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true
+      },
+      "passed": true
+    },
+    {
+      "case": "outside",
+      "plane_x_m": 0.6,
+      "expected": "outside",
+      "first_s": 0,
+      "measured_launch_velocity_m_s": [
+        2.299999999999972,
+        -4.299875284949257e-15,
+        0.29509499999997846
+      ],
+      "pre_net_fit_count": 0,
+      "pre_net_estimates_correct": 0,
+      "first_contact_m": null,
+      "second_s": null,
+      "second_contact_m": null,
+      "net_actually_clear": false,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        0.99,
+        0.34123393478261355
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "first_outside_serving_side": 18,
+        "observation_gap": 1
+      },
+      "vision_pre_points": 0,
+      "vision_post_points": 25,
+      "vision_observed": 25,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": null,
+      "truth_rebound_m_s": null,
+      "truth_intercept": null,
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true
+      },
+      "passed": true
+    },
+    {
+      "case": "interruption",
+      "plane_x_m": 0.8,
+      "expected": "interruption",
+      "first_s": 0.405,
+      "measured_launch_velocity_m_s": [
+        2.580000000000022,
+        -0.340000000000007,
+        0.31509499999998597
+      ],
+      "pre_net_fit_count": 16,
+      "pre_net_estimates_correct": 16,
+      "first_contact_m": [
+        -0.2876799999999893,
+        -0.017360000000001662,
+        0.76
+      ],
+      "second_s": 0.982,
+      "second_contact_m": [
+        1.200980000000025,
+        -0.2135400000000057,
+        0.76
+      ],
+      "net_actually_clear": true,
+      "net_hit_s": null,
+      "net_center_m": [
+        0.0,
+        -0.05527131782945807,
+        1.0317038196880746
+      ],
+      "statuses": {
+        "collecting_incoming": 4,
+        "bounce_model": 16,
+        "observation_gap": 1,
+        "collecting_rebound": 3,
+        "visual_correction": 14,
+        "insufficient_lead": 4,
+        "plane_already_passed": 9,
+        "flight_complete": 1
+      },
+      "vision_pre_points": 20,
+      "vision_post_points": 21,
+      "vision_observed": 89,
+      "vision_relay_held": 9,
+      "truth_incoming_m_s": [
+        2.5800000000000267,
+        -0.34000000000000435,
+        -3.657954999999977
+      ],
+      "truth_rebound_m_s": [
+        2.5800000000000227,
+        -0.340000000000007,
+        2.823952100929002
+      ],
+      "truth_intercept": {
+        "time_s": 0.8255813953488291,
+        "point_m": [
+          0.8,
+          -0.16069767441860652,
+          1.0996027482707265
+        ],
+        "velocity_m_s": [
+          2.5800000000000245,
+          -0.3400000000000067,
+          -1.3207728990709977
+        ]
+      },
+      "marker_add_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "valid_counts": [
+        16,
+        14
+      ],
+      "valid_first": [
+        {
+          "image_s": 0.097,
+          "pub_s": 0.126,
+          "time_s": 0.824690845,
+          "point_m": [
+            0.8,
+            -0.161434984449,
+            1.09245011881
+          ],
+          "velocity_m_s": [
+            2.58316845249,
+            -0.342285360759,
+            -1.32464525165
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.16825089042799998,
+          "phase": 1,
+          "event": false,
+          "net_observed": false,
+          "trajectory_rmse_mm": 4.512824196008056,
+          "first_xy_error_mm": 0.545454244932141,
+          "first_time_error_ms": -1.5794610000000042,
+          "incoming_velocity_error_m_s": 0.02099466888661272,
+          "rebound_velocity_error_m_s": 0.031672026172527956,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 10.384642360631801,
+          "second_time_error_ms": -6.099042999999971,
+          "intercept_error_mm": 7.190530876324168,
+          "intercept_time_error_ms": -0.8905503488291222,
+          "lead_s": 0.6995813953488291
+        },
+        {
+          "image_s": 0.545,
+          "pub_s": 0.577,
+          "time_s": 0.825088062,
+          "point_m": [
+            0.8,
+            -0.160918917923,
+            1.10007038965
+          ],
+          "velocity_m_s": [
+            2.58214221655,
+            -0.343812553534,
+            -1.29646605289
+          ],
+          "samples": 4,
+          "fit_rmse_mm": 0.192216882649,
+          "phase": 2,
+          "event": false,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.0948557652499586,
+          "first_xy_error_mm": 2.543662505859756,
+          "first_time_error_ms": -2.0520540000000254,
+          "incoming_velocity_error_m_s": 0.019467927495727243,
+          "rebound_velocity_error_m_s": 0.004420591829418176,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.9262645567176861,
+          "second_time_error_ms": -1.4595010000000297,
+          "intercept_error_mm": 0.5173365904757721,
+          "intercept_time_error_ms": -0.49333334882917246,
+          "lead_s": 0.24858139534882917
+        }
+      ],
+      "events": [
+        {
+          "image_s": 0.129,
+          "pub_s": 0.161,
+          "time_s": 0.823356387,
+          "point_m": [
+            0.8,
+            -0.156946788363,
+            1.09470687693
+          ],
+          "velocity_m_s": [
+            2.58765779299,
+            -0.337028039998,
+            -1.30743913564
+          ],
+          "samples": 7,
+          "fit_rmse_mm": 0.297232151081,
+          "phase": 1,
+          "event": true,
+          "net_observed": false,
+          "trajectory_rmse_mm": 6.326453734384352,
+          "first_xy_error_mm": 2.811050897935664,
+          "first_time_error_ms": -1.1416430000000255,
+          "incoming_velocity_error_m_s": 0.02242002081547719,
+          "rebound_velocity_error_m_s": 0.028523464524849173,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 7.252337364502392,
+          "second_time_error_ms": -5.697905000000003,
+          "intercept_error_mm": 6.1675523821927225,
+          "intercept_time_error_ms": -2.225008348829105,
+          "lead_s": 0.6645813953488291
+        },
+        {
+          "image_s": 0.561,
+          "pub_s": 0.592,
+          "time_s": 0.824938422,
+          "point_m": [
+            0.8,
+            -0.160953981862,
+            1.0997498863
+          ],
+          "velocity_m_s": [
+            2.58338089751,
+            -0.34408989066,
+            -1.29664711638
+          ],
+          "samples": 5,
+          "fit_rmse_mm": 0.17825574222899998,
+          "phase": 2,
+          "event": true,
+          "net_observed": true,
+          "trajectory_rmse_mm": 1.4353768900091968,
+          "first_xy_error_mm": 2.543662505859756,
+          "first_time_error_ms": -2.0520540000000254,
+          "incoming_velocity_error_m_s": 0.019467927495727243,
+          "rebound_velocity_error_m_s": 0.005400396097549174,
+          "second_predicted_on_table": true,
+          "second_xy_error_mm": 0.9097392789647547,
+          "second_time_error_ms": -1.7327309999999319,
+          "intercept_error_mm": 0.2955386695466035,
+          "intercept_time_error_ms": -0.6429733488291234,
+          "lead_s": 0.23358139534882916
+        }
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "net_judgment": true,
+        "useful_lead": true,
+        "gap_detected": true
+      },
+      "passed": true
+    },
+    {
+      "case": "stationary",
+      "plane_x_m": 0.8,
+      "expected": "stationary",
+      "first_s": 0,
+      "measured_launch_velocity_m_s": null,
+      "pre_net_fit_count": 0,
+      "pre_net_estimates_correct": 0,
+      "first_contact_m": null,
+      "second_s": null,
+      "second_contact_m": null,
+      "net_actually_clear": false,
+      "net_hit_s": null,
+      "net_center_m": null,
+      "statuses": {
+        "collecting_incoming": 4,
+        "no_incoming_flight": 4,
+        "high_residual": 81
+      },
+      "vision_pre_points": 0,
+      "vision_post_points": 89,
+      "vision_observed": 89,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": null,
+      "truth_rebound_m_s": null,
+      "truth_intercept": null,
+      "marker_add_ids": [
+        0,
+        5,
+        6
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "static_observed": true
+      },
+      "passed": true
+    },
+    {
+      "case": "no_ball",
+      "plane_x_m": 0.8,
+      "expected": "no_ball",
+      "first_s": 0,
+      "measured_launch_velocity_m_s": null,
+      "pre_net_fit_count": 0,
+      "pre_net_estimates_correct": 0,
+      "first_contact_m": null,
+      "second_s": null,
+      "second_contact_m": null,
+      "net_actually_clear": false,
+      "net_hit_s": null,
+      "net_center_m": null,
+      "statuses": {
+        "no_observation": 1
+      },
+      "vision_pre_points": 0,
+      "vision_post_points": 0,
+      "vision_observed": 0,
+      "vision_relay_held": 0,
+      "truth_incoming_m_s": null,
+      "truth_rebound_m_s": null,
+      "truth_intercept": null,
+      "marker_add_ids": [
+        5,
+        6
+      ],
+      "valid_counts": [
+        0,
+        0
+      ],
+      "valid_first": [
+        null,
+        null
+      ],
+      "events": [
+        null,
+        null
+      ],
+      "checks": {
+        "fixture_launch": true,
+        "causal": true,
+        "before_first": true,
+        "post_confirmed": true,
+        "unique_events": true,
+        "truth_setup": true,
+        "valid_output": true,
+        "no_observations": true
+      },
+      "passed": true
+    }
+  ]
+}

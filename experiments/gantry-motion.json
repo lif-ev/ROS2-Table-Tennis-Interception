@@ -1,0 +1,71 @@
+{
+  "case_count": 2,
+  "passed": 2,
+  "normal_contact_successes": 0,
+  "normal_count": 0,
+  "cases": [
+    {
+      "moves": [
+        {
+          "goal_yz_m": [
+            0.32,
+            1.2
+          ],
+          "settled_s": 0.395,
+          "end_error_mm": 0.0
+        },
+        {
+          "goal_yz_m": [
+            -0.25,
+            0.93
+          ],
+          "settled_s": 0.539,
+          "end_error_mm": 0.0
+        }
+      ],
+      "max_velocity_m_s": [
+        1.65,
+        1.15
+      ],
+      "max_command_m_s": [
+        1.65,
+        1.15
+      ],
+      "passed": true
+    },
+    {
+      "case": "independent_contact",
+      "mode": "physical",
+      "expected": "valid",
+      "fixture_launch": true,
+      "initial_velocity_m_s": [
+        2.5800000000000387,
+        -0.34000000000000713,
+        0.3150949999999753
+      ],
+      "first_contact_s": 0.415,
+      "net_exit_s": 0.5367751937984445,
+      "net_contact_count": 0,
+      "contact_s": 0.877,
+      "contact_xyz_m": [
+        0.92,
+        -0.17410000000000364,
+        1.038659170629195
+      ],
+      "contact_pair": [
+        "ping_pong_ball::ball_link::ball_collision",
+        "hw4_paddle::paddle_slide::paddle_face"
+      ],
+      "qualified_contact": true,
+      "a": null,
+      "b": null,
+      "controller_states": {
+        "test_target": 1
+      },
+      "online_hit": false,
+      "feedback_samples": 129,
+      "max_displacement_m": 0.1807034246533397,
+      "passed": true
+    }
+  ]
+}

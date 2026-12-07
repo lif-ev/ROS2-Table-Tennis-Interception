@@ -1,0 +1,17 @@
+hw4_ball_prediction:
+  ros__parameters:
+    use_sim_time: true
+    world_frame: hw4_table_tennis
+    min_samples: 5
+    min_span_s: 0.065
+    window_s: 0.35
+    max_gap_s: 0.085
+    max_rmse_m: 0.005
+    max_landing_change_m: 0.020
+    stable_predictions: 3
+    min_lead_s: 0.055
+    min_motion_m: 0.016
+    arm_height_m: 0.90
+    quiet_height_m: 0.85
+    quiet_s: 0.35
+    rebound_guard_s: 0.90

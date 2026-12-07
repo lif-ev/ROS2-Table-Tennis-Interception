@@ -1,0 +1,15 @@
+hw4_ball_intercept:
+  ros__parameters:
+    use_sim_time: true
+    world_frame: hw4_table_tennis
+    plane_x_m: 1.0
+    restitution: 0.772
+    horizontal_scale: 1.0
+    gap_s: 0.085
+    pre_min_samples: 5
+    post_min_samples: 4
+    pre_min_span_s: 0.065
+    post_min_span_s: 0.048
+    max_rmse_m: 0.006
+    stable_change_m: 0.020
+    min_remaining_s: 0.030

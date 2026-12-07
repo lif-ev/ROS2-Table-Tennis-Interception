@@ -1,0 +1,97 @@
+{
+  "test": "dynamic",
+  "cases": {
+    "pre_contact": {
+      "received_by_monitor": {
+        "rgb": 26,
+        "depth": 26,
+        "info": 26
+      },
+      "monitor_same_stamp_triplets": 26,
+      "observed_triplets_union": 26,
+      "node_processed": 26,
+      "status_counts": {
+        "no_ball": 1,
+        "ok": 25
+      },
+      "published_received": 25,
+      "detection_rate": 0.9615384615384616,
+      "output_per_observed_triplet": 0.9615384615384616,
+      "input_window_s": [
+        1e-09,
+        0.429
+      ],
+      "mean_process_ms": 2.142685230769231,
+      "p95_process_ms": 3.7097557500000002,
+      "first_output_s": 0.032,
+      "last_output_s": 0.417,
+      "mean_output_sim_hz": 62.337662337662344,
+      "max_output_gap_ms": 17.0,
+      "mean_output_wall_hz": 31.933693772394424,
+      "raw": {
+        "samples": 25,
+        "axis_bias_mm": [
+          -7.454591192195266,
+          -15.883135549308003,
+          6.946791551560396
+        ],
+        "axis_mae_mm": [
+          7.454591192195266,
+          15.883135549308003,
+          6.946791551560396
+        ],
+        "mean_euclidean_mm": 18.952423513490384,
+        "rmse_euclidean_mm": 18.952823131559015,
+        "max_euclidean_mm": 19.23317617009861
+      },
+      "corrected": {
+        "samples": 25,
+        "axis_bias_mm": [
+          0.42844076442712703,
+          0.9109688453576024,
+          -0.29781816247118176
+        ],
+        "axis_mae_mm": [
+          0.42844076442712703,
+          0.9109688453576024,
+          0.3165988379351825
+        ],
+        "mean_euclidean_mm": 1.0849468345394295,
+        "rmse_euclidean_mm": 1.0904276139808171,
+        "max_euclidean_mm": 1.256741256657074
+      }
+    }
+  },
+  "raw": {
+    "samples": 25,
+    "axis_bias_mm": [
+      -7.454591192195266,
+      -15.883135549308003,
+      6.946791551560396
+    ],
+    "axis_mae_mm": [
+      7.454591192195266,
+      15.883135549308003,
+      6.946791551560396
+    ],
+    "mean_euclidean_mm": 18.952423513490384,
+    "rmse_euclidean_mm": 18.952823131559015,
+    "max_euclidean_mm": 19.23317617009861
+  },
+  "corrected": {
+    "samples": 25,
+    "axis_bias_mm": [
+      0.42844076442712703,
+      0.9109688453576024,
+      -0.29781816247118176
+    ],
+    "axis_mae_mm": [
+      0.42844076442712703,
+      0.9109688453576024,
+      0.3165988379351825
+    ],
+    "mean_euclidean_mm": 1.0849468345394295,
+    "rmse_euclidean_mm": 1.0904276139808171,
+    "max_euclidean_mm": 1.256741256657074
+  }
+}

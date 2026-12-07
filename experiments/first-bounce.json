@@ -1,0 +1,927 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "case": "original",
+      "fixture_region": "center",
+      "truth_region": "center",
+      "truth_contact_s": 0.429,
+      "truth_landing_m": [
+        -0.336400000000009,
+        0.0,
+        0.76
+      ],
+      "vision_points": 104,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.129,
+        "receive_s": 0.129,
+        "predicted_contact_s": 0.427857812,
+        "landing_m": [
+          -0.334884688529,
+          -0.000111438564334,
+          0.76
+        ],
+        "region": "center",
+        "samples": 5,
+        "rmse_mm": 0.259742995508,
+        "stable_count": 1,
+        "horizontal_error_mm": 1.5194036355729736,
+        "contact_time_error_ms": -1.142188,
+        "lead_s": 0.3
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.427539385,
+        "landing_m": [
+          -0.335279348004,
+          0.000612671820642,
+          0.76
+        ],
+        "region": "center",
+        "samples": 7,
+        "rmse_mm": 0.240002050604,
+        "stable_count": 3,
+        "horizontal_error_mm": 1.2771952301695289,
+        "contact_time_error_ms": -1.460615,
+        "lead_s": 0.268
+      },
+      "passed": true
+    },
+    {
+      "case": "interruption",
+      "fixture_region": "center",
+      "truth_region": "center",
+      "truth_contact_s": 0.429,
+      "truth_landing_m": [
+        -0.336400000000009,
+        0.0,
+        0.76
+      ],
+      "vision_points": 72,
+      "held_back": 9,
+      "pre_contact_passed_points": 16,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 8,
+        "observation_gap": 1,
+        "predicting": 2,
+        "decision": 1,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.305,
+        "publish_s": 0.337,
+        "receive_s": 0.337,
+        "predicted_contact_s": 0.427260458,
+        "landing_m": [
+          -0.337109860982,
+          0.00115283085511,
+          0.76
+        ],
+        "region": "center",
+        "samples": 6,
+        "rmse_mm": 0.167894914185,
+        "stable_count": 1,
+        "horizontal_error_mm": 1.353854347500821,
+        "contact_time_error_ms": -1.739542,
+        "lead_s": 0.092
+      },
+      "decision": {
+        "image_s": 0.337,
+        "publish_s": 0.366,
+        "receive_s": 0.366,
+        "predicted_contact_s": 0.427267691,
+        "landing_m": [
+          -0.336807479396,
+          0.000933352085311,
+          0.76
+        ],
+        "region": "center",
+        "samples": 8,
+        "rmse_mm": 0.163519431604,
+        "stable_count": 3,
+        "horizontal_error_mm": 1.01842308168636,
+        "contact_time_error_ms": -1.732309,
+        "lead_s": 0.063
+      },
+      "passed": true
+    },
+    {
+      "case": "rearm",
+      "passed": true,
+      "truth_contact_s": 0.429,
+      "status_counts": {
+        "collecting": 9,
+        "predicting": 4,
+        "decision": 2,
+        "already_locked": 22,
+        "insufficient_lead": 10,
+        "flight_finished": 2,
+        "rearmed": 1,
+        "observation_gap": 1
+      },
+      "decision_count": 2,
+      "decision_publish_s": [
+        0.161,
+        3.937
+      ],
+      "throw_ids": [
+        1,
+        2
+      ],
+      "second_truth_contact_s": 4.141,
+      "second_truth_landing_m": [
+        0.006819603424039535,
+        -6.627573220797419e-22,
+        0.76
+      ],
+      "rearmed_publish_s": [
+        2.465
+      ]
+    },
+    {
+      "case": "outside",
+      "fixture_region": "none",
+      "truth_region": "none",
+      "truth_contact_s": null,
+      "truth_landing_m": null,
+      "vision_points": 27,
+      "held_back": 0,
+      "pre_contact_passed_points": null,
+      "decision_count": 0,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "outside_table": 21,
+        "flight_finished": 1,
+        "observation_gap": 1
+      },
+      "first_valid": null,
+      "decision": null,
+      "passed": true,
+      "truth_plane_crossing_m": [
+        -0.29709140016621943,
+        0.91,
+        0.78
+      ]
+    },
+    {
+      "case": "no_ball",
+      "fixture_region": "none",
+      "truth_region": "none",
+      "truth_contact_s": null,
+      "truth_landing_m": null,
+      "vision_points": 0,
+      "held_back": 0,
+      "pre_contact_passed_points": null,
+      "decision_count": 0,
+      "marker_add_ids": [],
+      "status_counts": {
+        "no_observation": 1
+      },
+      "first_valid": null,
+      "decision": null,
+      "passed": true
+    },
+    {
+      "case": "stationary",
+      "fixture_region": "none",
+      "truth_region": "none",
+      "truth_contact_s": null,
+      "truth_landing_m": null,
+      "vision_points": 73,
+      "held_back": 0,
+      "pre_contact_passed_points": null,
+      "decision_count": 0,
+      "marker_add_ids": [
+        0
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "stationary": 69
+      },
+      "first_valid": null,
+      "decision": null,
+      "passed": true
+    },
+    {
+      "case": "left_1",
+      "fixture_region": "left",
+      "truth_region": "left",
+      "truth_contact_s": 0.427,
+      "truth_landing_m": [
+        -0.7101000000000066,
+        -0.19,
+        0.76
+      ],
+      "vision_points": 75,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.127,
+        "receive_s": 0.127,
+        "predicted_contact_s": 0.424291636,
+        "landing_m": [
+          -0.712149927084,
+          -0.190587061994,
+          0.76
+        ],
+        "region": "left",
+        "samples": 5,
+        "rmse_mm": 0.393208200147,
+        "stable_count": 1,
+        "horizontal_error_mm": 2.1323327213380785,
+        "contact_time_error_ms": -2.708364,
+        "lead_s": 0.3
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.425136561,
+        "landing_m": [
+          -0.710726780939,
+          -0.188975436117,
+          0.76
+        ],
+        "region": "left",
+        "samples": 7,
+        "rmse_mm": 0.420350800328,
+        "stable_count": 3,
+        "horizontal_error_mm": 1.2010768068002486,
+        "contact_time_error_ms": -1.863439,
+        "lead_s": 0.266
+      },
+      "passed": true
+    },
+    {
+      "case": "left_2",
+      "fixture_region": "left",
+      "truth_region": "left",
+      "truth_contact_s": 0.429,
+      "truth_landing_m": [
+        -0.6863999999999906,
+        0.0,
+        0.76
+      ],
+      "vision_points": 75,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.126,
+        "receive_s": 0.126,
+        "predicted_contact_s": 0.426749179,
+        "landing_m": [
+          -0.689248151021,
+          0.000821068172949,
+          0.76
+        ],
+        "region": "left",
+        "samples": 5,
+        "rmse_mm": 0.45842513533499996,
+        "stable_count": 1,
+        "horizontal_error_mm": 2.96413852292819,
+        "contact_time_error_ms": -2.250821,
+        "lead_s": 0.303
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.427149224,
+        "landing_m": [
+          -0.687468496267,
+          0.000718247248393,
+          0.76
+        ],
+        "region": "left",
+        "samples": 7,
+        "rmse_mm": 0.420905405555,
+        "stable_count": 3,
+        "horizontal_error_mm": 1.2874639344219447,
+        "contact_time_error_ms": -1.850776,
+        "lead_s": 0.268
+      },
+      "passed": true
+    },
+    {
+      "case": "left_3",
+      "fixture_region": "left",
+      "truth_region": "left",
+      "truth_contact_s": 0.433,
+      "truth_landing_m": [
+        -0.6600000000000115,
+        0.18,
+        0.76
+      ],
+      "vision_points": 73,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.123,
+        "receive_s": 0.126,
+        "predicted_contact_s": 0.432891047,
+        "landing_m": [
+          -0.658168487741,
+          0.181037367585,
+          0.76
+        ],
+        "region": "left",
+        "samples": 5,
+        "rmse_mm": 0.29248577029899997,
+        "stable_count": 1,
+        "horizontal_error_mm": 2.104891603222835,
+        "contact_time_error_ms": -0.108953,
+        "lead_s": 0.31
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.432423623,
+        "landing_m": [
+          -0.658138176281,
+          0.181265055938,
+          0.76
+        ],
+        "region": "left",
+        "samples": 7,
+        "rmse_mm": 0.28561381798499996,
+        "stable_count": 3,
+        "horizontal_error_mm": 2.2509451541391825,
+        "contact_time_error_ms": -0.576377,
+        "lead_s": 0.272
+      },
+      "passed": true
+    },
+    {
+      "case": "center_1",
+      "fixture_region": "center",
+      "truth_region": "center",
+      "truth_contact_s": 0.427,
+      "truth_landing_m": [
+        -0.17010000000000475,
+        -0.19,
+        0.76
+      ],
+      "vision_points": 74,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.129,
+        "receive_s": 0.129,
+        "predicted_contact_s": 0.425455773,
+        "landing_m": [
+          -0.169727529084,
+          -0.188271147818,
+          0.76
+        ],
+        "region": "center",
+        "samples": 5,
+        "rmse_mm": 0.181878430167,
+        "stable_count": 1,
+        "horizontal_error_mm": 1.7685204127958458,
+        "contact_time_error_ms": -1.544227,
+        "lead_s": 0.298
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.425197184,
+        "landing_m": [
+          -0.170197610527,
+          -0.189091847447,
+          0.76
+        ],
+        "region": "center",
+        "samples": 7,
+        "rmse_mm": 0.207531246998,
+        "stable_count": 3,
+        "horizontal_error_mm": 0.9133832024406364,
+        "contact_time_error_ms": -1.802816,
+        "lead_s": 0.266
+      },
+      "passed": true
+    },
+    {
+      "case": "center_2",
+      "fixture_region": "center",
+      "truth_region": "center",
+      "truth_contact_s": 0.429,
+      "truth_landing_m": [
+        -0.1464000000000071,
+        0.0,
+        0.76
+      ],
+      "vision_points": 73,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.128,
+        "receive_s": 0.128,
+        "predicted_contact_s": 0.42738375,
+        "landing_m": [
+          -0.148052423277,
+          0.00167093849132,
+          0.76
+        ],
+        "region": "center",
+        "samples": 5,
+        "rmse_mm": 0.137898426943,
+        "stable_count": 1,
+        "horizontal_error_mm": 2.350008112352523,
+        "contact_time_error_ms": -1.61625,
+        "lead_s": 0.301
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.427314874,
+        "landing_m": [
+          -0.146948488629,
+          0.000912761732516,
+          0.76
+        ],
+        "region": "center",
+        "samples": 7,
+        "rmse_mm": 0.149870347768,
+        "stable_count": 3,
+        "horizontal_error_mm": 1.064882038763036,
+        "contact_time_error_ms": -1.685126,
+        "lead_s": 0.268
+      },
+      "passed": true
+    },
+    {
+      "case": "center_3",
+      "fixture_region": "center",
+      "truth_region": "center",
+      "truth_contact_s": 0.433,
+      "truth_landing_m": [
+        -0.12000000000000122,
+        0.18,
+        0.76
+      ],
+      "vision_points": 74,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.129,
+        "receive_s": 0.129,
+        "predicted_contact_s": 0.431510641,
+        "landing_m": [
+          -0.12041608174,
+          0.180667672351,
+          0.76
+        ],
+        "region": "center",
+        "samples": 5,
+        "rmse_mm": 0.160328826931,
+        "stable_count": 1,
+        "horizontal_error_mm": 0.7867085754269507,
+        "contact_time_error_ms": -1.489359,
+        "lead_s": 0.304
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.431559132,
+        "landing_m": [
+          -0.120278074609,
+          0.180604798286,
+          0.76
+        ],
+        "region": "center",
+        "samples": 7,
+        "rmse_mm": 0.17148924511900002,
+        "stable_count": 3,
+        "horizontal_error_mm": 0.6656624181357904,
+        "contact_time_error_ms": -1.440868,
+        "lead_s": 0.272
+      },
+      "passed": true
+    },
+    {
+      "case": "right_1",
+      "fixture_region": "right",
+      "truth_region": "right",
+      "truth_contact_s": 0.427,
+      "truth_landing_m": [
+        0.7698999999999934,
+        -0.19,
+        0.76
+      ],
+      "vision_points": 74,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.124,
+        "receive_s": 0.125,
+        "predicted_contact_s": 0.425683641,
+        "landing_m": [
+          0.770755043806,
+          -0.189982899873,
+          0.76
+        ],
+        "region": "right",
+        "samples": 5,
+        "rmse_mm": 0.31538348258099996,
+        "stable_count": 1,
+        "horizontal_error_mm": 0.8552147826913158,
+        "contact_time_error_ms": -1.316359,
+        "lead_s": 0.303
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.425710486,
+        "landing_m": [
+          0.769649259387,
+          -0.189703838886,
+          0.76
+        ],
+        "region": "right",
+        "samples": 7,
+        "rmse_mm": 0.307275529211,
+        "stable_count": 3,
+        "horizontal_error_mm": 0.38804930157133094,
+        "contact_time_error_ms": -1.289514,
+        "lead_s": 0.266
+      },
+      "passed": true
+    },
+    {
+      "case": "right_2",
+      "fixture_region": "right",
+      "truth_region": "right",
+      "truth_contact_s": 0.429,
+      "truth_landing_m": [
+        0.793599999999991,
+        0.0,
+        0.76
+      ],
+      "vision_points": 74,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.126,
+        "receive_s": 0.126,
+        "predicted_contact_s": 0.427234471,
+        "landing_m": [
+          0.793597992078,
+          0.00213760880988,
+          0.76
+        ],
+        "region": "right",
+        "samples": 5,
+        "rmse_mm": 0.188598289448,
+        "stable_count": 1,
+        "horizontal_error_mm": 2.1376097529313696,
+        "contact_time_error_ms": -1.765529,
+        "lead_s": 0.303
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.161,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.427258436,
+        "landing_m": [
+          0.79403518701,
+          0.000786863679937,
+          0.76
+        ],
+        "region": "right",
+        "samples": 7,
+        "rmse_mm": 0.18487786248299998,
+        "stable_count": 3,
+        "horizontal_error_mm": 0.8991897377553686,
+        "contact_time_error_ms": -1.741564,
+        "lead_s": 0.268
+      },
+      "passed": true
+    },
+    {
+      "case": "right_3",
+      "fixture_region": "right",
+      "truth_region": "right",
+      "truth_contact_s": 0.433,
+      "truth_landing_m": [
+        0.8199999999999885,
+        0.18,
+        0.76
+      ],
+      "vision_points": 74,
+      "held_back": 0,
+      "pre_contact_passed_points": 25,
+      "decision_count": 1,
+      "marker_add_ids": [
+        0,
+        1,
+        2
+      ],
+      "status_counts": {
+        "collecting": 4,
+        "predicting": 2,
+        "decision": 1,
+        "already_locked": 13,
+        "insufficient_lead": 5,
+        "flight_finished": 1
+      },
+      "first_valid": {
+        "image_s": 0.097,
+        "publish_s": 0.128,
+        "receive_s": 0.128,
+        "predicted_contact_s": 0.431180737,
+        "landing_m": [
+          0.822301842945,
+          0.178238946276,
+          0.76
+        ],
+        "region": "right",
+        "samples": 5,
+        "rmse_mm": 0.238054934572,
+        "stable_count": 1,
+        "horizontal_error_mm": 2.8982393210901725,
+        "contact_time_error_ms": -1.819263,
+        "lead_s": 0.305
+      },
+      "decision": {
+        "image_s": 0.129,
+        "publish_s": 0.16,
+        "receive_s": 0.161,
+        "predicted_contact_s": 0.431598864,
+        "landing_m": [
+          0.821659424653,
+          0.179936646711,
+          0.76
+        ],
+        "region": "right",
+        "samples": 7,
+        "rmse_mm": 0.308295697038,
+        "stable_count": 3,
+        "horizontal_error_mm": 1.6606335592927932,
+        "contact_time_error_ms": -1.401136,
+        "lead_s": 0.273
+      },
+      "passed": true
+    }
+  ],
+  "on_table_normal_trials": 10,
+  "normal_correct_regions": 10,
+  "mean_horizontal_error_mm": 1.160848138348986,
+  "max_horizontal_error_mm": 2.2509451541391825,
+  "mean_abs_contact_error_ms": 1.5112231,
+  "min_lead_s": 0.266,
+  "mean_lead_s": 0.2687,
+  "by_sample_count": [
+    {
+      "samples": 5,
+      "predictions": 10,
+      "mean_mm": 1.9517067440350258,
+      "max_mm": 2.96413852292819
+    },
+    {
+      "samples": 6,
+      "predictions": 10,
+      "mean_mm": 1.4392880334997207,
+      "max_mm": 2.5937726923313433
+    },
+    {
+      "samples": 7,
+      "predictions": 10,
+      "mean_mm": 1.160848138348986,
+      "max_mm": 2.2509451541391825
+    },
+    {
+      "samples": 8,
+      "predictions": 10,
+      "mean_mm": 1.0379237302988291,
+      "max_mm": 1.6745926332497543
+    },
+    {
+      "samples": 9,
+      "predictions": 10,
+      "mean_mm": 0.8323891437974946,
+      "max_mm": 1.1727375109403304
+    },
+    {
+      "samples": 10,
+      "predictions": 10,
+      "mean_mm": 0.8969812907349827,
+      "max_mm": 1.3273804156791753
+    },
+    {
+      "samples": 11,
+      "predictions": 10,
+      "mean_mm": 0.94313602527668,
+      "max_mm": 1.6396886895851945
+    },
+    {
+      "samples": 12,
+      "predictions": 10,
+      "mean_mm": 0.974001017574303,
+      "max_mm": 1.6651532087990013
+    },
+    {
+      "samples": 13,
+      "predictions": 10,
+      "mean_mm": 1.0204446637599263,
+      "max_mm": 1.580141243629707
+    },
+    {
+      "samples": 14,
+      "predictions": 10,
+      "mean_mm": 0.9727654927963888,
+      "max_mm": 1.409473503577244
+    },
+    {
+      "samples": 15,
+      "predictions": 10,
+      "mean_mm": 0.9728045085510851,
+      "max_mm": 1.465512706977964
+    },
+    {
+      "samples": 16,
+      "predictions": 10,
+      "mean_mm": 0.9479562233269686,
+      "max_mm": 1.281614741173601
+    },
+    {
+      "samples": 17,
+      "predictions": 10,
+      "mean_mm": 0.931178554799158,
+      "max_mm": 1.1401472918720064
+    },
+    {
+      "samples": 18,
+      "predictions": 10,
+      "mean_mm": 0.8889429455085661,
+      "max_mm": 1.154683828634665
+    },
+    {
+      "samples": 19,
+      "predictions": 10,
+      "mean_mm": 0.8565022443812229,
+      "max_mm": 1.1389266176495703
+    },
+    {
+      "samples": 20,
+      "predictions": 10,
+      "mean_mm": 0.876709229803034,
+      "max_mm": 1.0895558244713568
+    }
+  ]
+}

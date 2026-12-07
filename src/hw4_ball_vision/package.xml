@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>hw4_ball_vision</name>
+  <version>0.1.0</version>
+  <description>Online RGB-D ball observations for ROS coursework stage 06.</description>
+  <maintainer email="maintainers@example.org">Project maintainers</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend><depend>sensor_msgs</depend><depend>geometry_msgs</depend>
+  <depend>visualization_msgs</depend><depend>rosgraph_msgs</depend><depend>cv_bridge</depend>
+  <depend>libopencv-dev</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

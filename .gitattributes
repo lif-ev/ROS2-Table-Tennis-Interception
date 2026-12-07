@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+models/hw4_actuators/LICENSE_ROBOTIS -whitespace
+models/hw4_actuators/burger_upstream.sdf -whitespace

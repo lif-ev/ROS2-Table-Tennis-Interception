@@ -1,0 +1,10 @@
+hw4_ball_vision:
+  ros__parameters:
+    camera_xyz_m: [-1.55, -2.05, 2.20]
+    camera_rpy_rad: [0.0, 0.39, 1.04]
+    optical_frame: hw4_rgbd_optical
+    world_frame: hw4_table_tennis
+    ball_radius_m: 0.02
+    hsv_min: [4, 130, 90]
+    hsv_max: [32, 255, 255]
+    depth_limits_m: [0.15, 8.0]

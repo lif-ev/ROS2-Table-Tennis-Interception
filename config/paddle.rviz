@@ -1,0 +1,68 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Ground grid
+      Enabled: true
+      Value: true
+      Cell Size: 0.5
+      Plane Cell Count: 10
+      Color: 110; 126; 143
+      Alpha: 0.45
+      Plane: XY
+      Reference Frame: <Fixed Frame>
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Bounce and interception
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /hw4/ball/intercept_markers
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+      Namespaces: {}
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Paddle position, target and motion
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /hw4/paddle/markers
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+      Namespaces: {}
+    - Class: rviz_default_plugins/Image
+      Name: Live RGB detection
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /hw4/ball/annotated
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+      Transport Hint: raw
+  Enabled: true
+  Global Options:
+    Background Color: 25; 32; 43
+    Fixed Frame: hw4_table_tennis
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Orbit
+      Distance: 4.55
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.93
+      Pitch: 0.51
+      Yaw: 4.46
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz)
+Window Geometry:
+  Width: 1160
+  Height: 740

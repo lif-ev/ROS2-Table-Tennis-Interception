@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 385" role="img" aria-labelledby="title description">
+  <title id="title">World coordinates and fixed interception plane</title>
+  <desc id="description">Top and side views. X runs along the table toward the paddle, Y across the table, and Z upward. The virtual plane is at X 0.900 meters. The paddle face is 20 millimeters farther in X. The two plane marks are separated for readability.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#263b49"/>
+    </marker>
+  </defs>
+  <rect width="920" height="385" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#263b49">
+    <text x="46" y="35" font-size="23" font-weight="bold">Top view · X–Y</text>
+    <text x="493" y="35" font-size="23" font-weight="bold">Side view · X–Z</text>
+
+    <rect x="57" y="83" width="339" height="185" fill="#eaf3fa" stroke="#4d748f" stroke-width="2"/>
+    <line x1="226" y1="78" x2="226" y2="273" stroke="#263b49" stroke-width="5"/>
+    <line x1="226" y1="175" x2="282" y2="175" stroke="#263b49" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="226" y1="175" x2="226" y2="121" stroke="#263b49" stroke-width="2" marker-end="url(#arrow)"/>
+    <circle cx="226" cy="175" r="4" fill="#263b49"/>
+    <text x="289" y="181" font-size="17">+X</text>
+    <text x="237" y="130" font-size="17">+Y</text>
+    <line x1="337" y1="70" x2="337" y2="282" stroke="#72549a" stroke-width="3" stroke-dasharray="8 5"/>
+    <line x1="350" y1="125" x2="350" y2="225" stroke="#007a80" stroke-width="5"/>
+    <text x="74" y="107" font-size="16">Launch side</text>
+    <text x="256" y="105" font-size="16">Receiving side</text>
+    <text x="186" y="299" font-size="16">Net at X = 0</text>
+
+    <line x1="507" y1="236" x2="848" y2="236" stroke="#4d748f" stroke-width="7"/>
+    <line x1="677" y1="236" x2="677" y2="210" stroke="#263b49" stroke-width="5"/>
+    <line x1="788" y1="70" x2="788" y2="310" stroke="#72549a" stroke-width="3" stroke-dasharray="8 5"/>
+    <line x1="801" y1="142" x2="801" y2="195" stroke="#007a80" stroke-width="7"/>
+    <line x1="490" y1="310" x2="857" y2="310" stroke="#9aabb7" stroke-width="2"/>
+    <line x1="677" y1="310" x2="746" y2="310" stroke="#263b49" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="677" y1="310" x2="677" y2="267" stroke="#263b49" stroke-width="2" marker-end="url(#arrow)"/>
+    <circle cx="677" cy="310" r="4" fill="#263b49"/>
+    <text x="750" y="302" font-size="17">+X</text>
+    <text x="686" y="276" font-size="17">+Z</text>
+    <text x="508" y="223" font-size="16">Table at Z = 0.760 m</text>
+    <text x="629" y="330" font-size="16">World origin</text>
+    <circle cx="788" cy="168" r="12" fill="#ec9839" stroke="#a45416" stroke-width="1.5"/>
+    <text x="533" y="166" font-size="16">Ball center on the virtual plane</text>
+    <path d="M755 163 L775 166" fill="none" stroke="#8d633a" stroke-width="1.5"/>
+
+    <line x1="47" y1="350" x2="84" y2="350" stroke="#72549a" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="94" y="356" font-size="17">Virtual interception plane · X = 0.900 m</text>
+    <line x1="493" y1="350" x2="530" y2="350" stroke="#007a80" stroke-width="5"/>
+    <text x="540" y="356" font-size="17">Paddle face · X = 0.920 m</text>
+    <text x="47" y="378" font-size="14" fill="#556b7a">Schematic · the 20 mm offset is enlarged for readability.</text>
+  </g>
+</svg>
