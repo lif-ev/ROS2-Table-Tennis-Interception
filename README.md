@@ -8,6 +8,35 @@ A fixed RGB-D camera tracks a 40 mm table tennis ball. A ROS 2 pipeline estimate
 
 *Slow playback of archived frames from the Gazebo RGB-D camera. Its original overlay shows the visual ball center. The independent contact log records the collision at 0.877 s; the nearest displayed frames are at 0.833 s and 0.897 s.*
 
+## Build and run
+
+Use Ubuntu 24.04 with [ROS 2 Jazzy installed](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html). The commands run in Bash. On Windows, open Ubuntu in WSL2 with WSLg and clone under your Linux home directory. The Gazebo integration package below installs the Jazzy-compatible Gazebo Harmonic dependencies.
+
+**First setup**
+
+```bash
+cd ~
+git clone https://github.com/lif-ev/ROS2-Table-Tennis-Interception.git
+cd ROS2-Table-Tennis-Interception
+source /opt/ros/jazzy/setup.bash
+sudo apt update
+sudo apt install ros-jazzy-ros-gz ros-jazzy-rviz2 ros-jazzy-rmw-fastrtps-cpp \
+  python3-colcon-common-extensions python3-rosdep python3-numpy python3-yaml python3-opencv
+# Run once per machine if rosdep has not been initialized:
+# sudo rosdep init
+rosdep update
+rosdep install --from-paths src --ignore-src -y --rosdistro jazzy
+colcon build --base-paths src --executor sequential --cmake-args -DCMAKE_BUILD_TYPE=Release
+```
+
+**Run the demo** from the repository root after building:
+
+```bash
+bash tools/demo_robot.sh play
+```
+
+Gazebo and RViz open for one throw. Look for the ball clearing the net, paddle contact, and the gantry returning home. When the terminal says `Flight complete`, press Enter to close the windows and print the contact summary. The run is saved under `results/stage10/demo_*`. To advance through checkpoints with Enter, use `bash tools/demo_robot.sh pause`. To verify contact from the terminal without opening the GUI, use the [single-trial check](docs/reproduce.md#check-one-trial).
+
 ## Scene and coordinates
 
 ![Top and side views of the fixed interception plane, table axes and gantry](docs/media/coordinates.svg)
@@ -63,23 +92,6 @@ The prediction nodes fit X/Y linearly and fit Z after gravity compensation. **A*
 Prediction lead is measured from ROS event publication to the Gazebo ground-truth crossing. The A/B averages are from the six-trial virtual-plane benchmark. The example below shows one of those trials at X = 0.800 m. Ground-truth pose and collision logs are used for evaluation. All results are simulation measurements under a simplified contact model.
 
 ![Chinese plot labels: full X–Z trajectory and a Y–Z zoom of the A/B point errors for valid_2 at X = 0.800 m](docs/media/ab-interception.png)
-
-## Build and run
-
-Tested on Ubuntu 24.04 (WSL2), ROS 2 Jazzy, Gazebo Harmonic, OpenCV 4.6 and Fast DDS. Use a Linux filesystem for the ROS workspace under WSL2.
-
-```bash
-source /opt/ros/jazzy/setup.bash
-sudo apt install ros-jazzy-ros-gz ros-jazzy-rviz2 ros-jazzy-rmw-fastrtps-cpp \
-  python3-colcon-common-extensions python3-rosdep python3-numpy python3-yaml python3-opencv
-# Run sudo rosdep init once if rosdep has not been configured.
-rosdep update
-rosdep install --from-paths src --ignore-src -r -y --rosdistro jazzy
-colcon build --base-paths src --cmake-args -DCMAKE_BUILD_TYPE=Release
-bash tools/demo_robot.sh play
-```
-
-The demo opens Gazebo and RViz. For stepped playback use `bash tools/demo_robot.sh pause`. For an automated run and output locations see [reproduction instructions](docs/reproduce.md).
 
 ## Repository map
 

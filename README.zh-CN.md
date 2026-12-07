@@ -8,6 +8,18 @@
 
 *动图由已归档的仿真相机帧慢放制成。接触日志记录碰撞发生在 0.877 s，前后相机帧分别为 0.833 s 和 0.897 s。*
 
+## 快速开始
+
+在 **Ubuntu 24.04 的 Bash** 中运行。Windows 用户打开 WSL2 的 Ubuntu 终端，将仓库克隆到 Linux 主目录。图形演示需要 WSLg。首次运行按英文 README 安装依赖、克隆并编译，环境为 ROS 2 Jazzy 和 Gazebo Harmonic。[完整安装与编译命令](README.md#build-and-run)
+
+编译完成后，在仓库根目录运行：
+
+```bash
+bash tools/demo_robot.sh play
+```
+
+命令会打开 Gazebo 和 RViz，演示一次抛球、越网、触球和滑轨回中。终端出现 `Flight complete` 后按回车关闭窗口并查看碰撞摘要。记录保存在 `results/stage10/demo_*`。将 `play` 改成 `pause` 可按提示用回车分步查看。如果只想从终端确认触球，可运行[单工况检查](docs/reproduce.md#check-one-trial)。
+
 ## 场景与数据流
 
 ![球台世界坐标系、固定拦截平面和双轴滑轨](docs/media/coordinates.svg)
@@ -54,15 +66,9 @@ A/B 平均值来自六组独立仿真工况。提前量等于 Gazebo 真值越�
 
 ![左侧为完整 X–Z 轨迹，右侧为同工况的 Y–Z 拦截误差放大图](docs/media/ab-interception.png)
 
-## 构建与复现
+## 目录与复现资料
 
-验证环境为 WSL2 Ubuntu 24.04、ROS 2 Jazzy、Gazebo Harmonic、OpenCV 4.6 和 Fast DDS。按[安装与构建命令](README.md#build-and-run)准备依赖后，在仓库根目录运行：
-
-```bash
-bash tools/demo_robot.sh play
-```
-
-`pause` 可分段查看。单工况自动验证、独立 A/B 评测及批量复现见[复现说明](docs/reproduce.md)。
+独立 A/B 评测和批量复现实验见[复现说明](docs/reproduce.md)。
 
 | 路径 | 用途 |
 | --- | --- |

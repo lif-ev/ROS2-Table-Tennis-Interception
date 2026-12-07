@@ -12,7 +12,9 @@ bash tools/demo_robot.sh pause
 
 Each demo creates a timestamped directory under `results/stage10/`. Review the summary, `events.csv`, `paddle.jsonstream`, vision frames and control feedback. RViz shows the predicted trajectory and paddle targets.
 
-To check one representative trial and then run the complete suite in separate output directories:
+## Check one trial
+
+This command runs Gazebo server-side and checks whether the paddle actually contacts the ball. It works independently of the GUI demo. The RGB-D sensor still requires working Gazebo rendering.
 
 ```bash
 export ROS_DOMAIN_ID=84 GZ_PARTITION=table_tennis_reproduction
@@ -20,6 +22,15 @@ source tools/rgbd_env.sh
 source install/local_setup.bash
 run_id=$(date +%Y%m%d_%H%M%S)
 python3 tools/check_robot.py "results/smoke_$run_id" --case valid_2
+```
+
+A successful run exits with code 0 and prints a line starting with `valid_2 True`. The sample run made contact at simulation time 0.877 s, and logged acceptance of A and B followed by return to home. Read `results/smoke_<run_id>/summary.json` for the result and `results/smoke_<run_id>/valid_2/paddle.jsonstream` for the contact log. If Gazebo or a ROS node does not start, check `gazebo.log`, `bridge.log`, and `control.log` in the same case directory.
+
+## Full integrated evaluation
+
+Run in the same sourced shell:
+
+```bash
 python3 tools/check_robot.py "results/full_$run_id" --suite stage10
 ```
 
